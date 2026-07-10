@@ -14,8 +14,8 @@ class Book {
 }
 
 void main() {
-  Book book1 = Book("Flutter Programming", "John Smith", 450.0);
-  Book book2 = Book("Dart for Beginners", "Alice Brown", 320.0);
+  Book book1 = Book("Programming", "John", 450.0);
+  Book book2 = Book("Dart", "Alice", 320.0);
 
   book1.showDetail();
   book2.showDetail();
